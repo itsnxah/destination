@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Events — Destination</title>
+<meta name="description" content="Ein Rückblick auf Hochzeiten, Stadtfeste, Firmenevents und Privatfeiern, bei denen Destination live gespielt hat.">
+<link rel="canonical" href="https://www.destination-band.de/events.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Events — Destination">
+<meta property="og:description" content="Ein Rückblick auf unvergessliche Auftritte.">
+<meta property="og:image" content="images/og-image.jpg">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-inner">
+
+<a href="#main" class="skip-link">Zum Inhalt springen</a>
+
+<nav class="navbar" aria-label="Hauptnavigation">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <circle cx="9" cy="24" r="2.6" fill="url(#navGrad)"/>
+        <path d="M14 24a5 5 0 0 0-5-5" stroke="url(#navGrad)" stroke-width="2" stroke-linecap="round" fill="none"/>
+        <path d="M19 24a10 10 0 0 0-10-10" stroke="url(#navGrad)" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.75"/>
+        <path d="M24 24a15 15 0 0 0-15-15" stroke="url(#navGrad)" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.45"/>
+        <defs><linearGradient id="navGrad" x1="0" y1="32" x2="32" y2="0"><stop stop-color="#DDB968"/><stop offset="1" stop-color="#E08B2E"/></linearGradient></defs>
+      </svg>
+      DESTINATION
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="ueber-uns.html">Über uns</a>
+      <a href="events.html">Events</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="kontakt.html" class="btn btn-primary btn-sm">Jetzt anfragen</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="nav-mobile-panel">
+  <a href="index.html">Home</a>
+  <a href="ueber-uns.html">Über uns</a>
+  <a href="events.html">Events</a>
+  <a href="galerie.html">Galerie</a>
+  <a href="kontakt.html">Kontakt</a>
+</div>
+
+<main id="main">
+
+  <section class="inner-hero">
+    <div class="container">
+      <span class="eyebrow">Rückblick</span>
+      <h1>Vergangene Auftritte</h1>
+      <p class="section-subtitle">Ein Rückblick auf unvergessliche Momente</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+
+      <div class="filter-bar reveal">
+        <button class="filter-btn is-active" data-filter="alle">Alle</button>
+        <button class="filter-btn" data-filter="hochzeiten">Hochzeiten</button>
+        <button class="filter-btn" data-filter="stadtfeste">Stadtfeste</button>
+        <button class="filter-btn" data-filter="firmenevents">Firmenevents</button>
+        <button class="filter-btn" data-filter="privatfeiern">Privatfeiern</button>
+      </div>
+
+      <div class="event-grid">
+
+        <!-- Kurzbeschreibung im data-desc unten gern nach Wunsch anpassen -->
+        <article class="event-card reveal" data-category="stadtfeste" data-desc="Destination sorgte beim Kirmes Rockenberg für ausgelassene Stimmung auf der Bühne und der Tanzfläche.">
+          <div class="event-thumb">
+            <span class="event-tag">Stadtfeste</span>
+            <img src="images/events/event-1.jpg" alt="Kirmes Rockenberg" loading="lazy">
+          </div>
+          <div class="event-body">
+            <div class="event-date">20. September 2025</div>
+            <h3 class="event-name">Kirmes Rockenberg</h3>
+            <div class="event-loc">Rockenberg, Deutschland</div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Wird automatisch eingeblendet, wenn ein Filter keine Treffer hat -->
+      <p class="event-empty-state" hidden>Für diese Kategorie sind aktuell noch keine Auftritte hinterlegt.</p>
+    </div>
+  </section>
+
+</main>
+
+<div class="modal-overlay event-modal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-label="Event-Details">
+    <button class="modal-close" aria-label="Schließen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal-image"><img src="" alt=""></div>
+    <div class="modal-content">
+      <span class="event-tag"></span>
+      <div class="event-date"></div>
+      <h3></h3>
+      <div class="event-loc"></div>
+      <p class="modal-desc"></p>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="9" cy="24" r="2.6" fill="url(#navGradF)"/>
+            <path d="M14 24a5 5 0 0 0-5-5" stroke="url(#navGradF)" stroke-width="2" stroke-linecap="round" fill="none"/>
+            <path d="M19 24a10 10 0 0 0-10-10" stroke="url(#navGradF)" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.75"/>
+            <path d="M24 24a15 15 0 0 0-15-15" stroke="url(#navGradF)" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.45"/>
+            <defs><linearGradient id="navGradF" x1="0" y1="32" x2="32" y2="0"><stop stop-color="#DDB968"/><stop offset="1" stop-color="#E08B2E"/></linearGradient></defs>
+          </svg>
+          DESTINATION
+        </a>
+        <p>Amplifying your world in stereo. Live-Musik für Hochzeiten, Stadtfeste, Firmenevents und private Feiern.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="Destination auf Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Destination auf Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 8.5h-2c-.8 0-1.5.7-1.5 1.5v2h3.5l-.5 3h-3V21h-3v-6H7v-3h1.5v-2c0-2.2 1.8-4 4-4H15v2.5z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Destination auf YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="6" width="19" height="12" rx="4"/><path d="M10.5 9.5l5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="index.html">Home</a>
+        <a href="ueber-uns.html">Über uns</a>
+        <a href="events.html">Events</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="kontakt.html">Kontakt</a>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <span>booking@destination-band.de</span>
+        <span>+49 (0) 123 456 789</span>
+        <span>Musterstadt, Deutschland</span>
+      </div>
+      <div class="footer-col">
+        <h4>Am Ball bleiben</h4>
+        <p style="color:var(--smoke-light); margin-bottom:0.9rem; font-size:0.92rem;">Neue Termine direkt ins Postfach.</p>
+        <form class="footer-newsletter" onsubmit="return false;">
+          <input type="email" placeholder="E-Mail-Adresse" aria-label="E-Mail für Newsletter" required>
+          <button type="submit" aria-label="Anmelden">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Destination. Alle Rechte vorbehalten.</span>
+      <div class="footer-bottom-links">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="fab-group">
+  <a href="kontakt.html" class="fab-book"><span class="dot"></span> Jetzt buchen</a>
+  <button class="fab-top" aria-label="Nach oben scrollen">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+</div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
